@@ -12,4 +12,6 @@
 
 **[If Expressions](./If-Expressions)**
 
+**[Loops](./Loops)**
+
 **[Functions](./Functions)**
