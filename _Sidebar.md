@@ -4,6 +4,6 @@
 
 [Introduction](./Introduction)
 
-[Getting Started](./Getting Started)
+[Getting Started](./Getting-Started)
 
 [Variables](./Variables)
