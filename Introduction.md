@@ -1,0 +1,1 @@
+So, what is Krip? To put it simply, Krip is a Spigot plugin that provides [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)-like coding syntax (with some differences) for your server. If you have never coded in your life or are a beginner, I recommend using something like [Skript](https://github.com/SkriptLang/Skript) instead.
