@@ -1,9 +1,9 @@
 ## Start Here
 
-[Home](./)
+**[Home](./)**
 
-[Introduction](./Introduction)
+**[Introduction](./Introduction)**
 
-[Getting Started](./Getting-Started)
+**[Getting Started](./Getting-Started)**
 
-[Variables](./Variables)
+**[Variables](./Variables)**
