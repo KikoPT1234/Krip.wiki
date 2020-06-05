@@ -10,7 +10,15 @@ number == 3 // false
 - `!=` checks if a value is not equal to another
 - `!` negates the condition
 - `<` less than
-- `<` less than
-- `<` less than
+- `>` greater than
+- `<=` less than or equal to
+- `>=` greater than or equal to
+
+There are also the AND and OR operators:
+
+```js
+number == 3 & number == 2 // false
+number == 3 | number == 2 // true
+```
 
 Conditions are mostly used when paired with [`if` statements](./If-Statements).
