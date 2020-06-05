@@ -28,3 +28,5 @@ f(5, 3) // 8
 ```
 
 There are also some built-in functions, such as `print`, `type`, `format`, `broadcast`, and `onEvent`.
+
+<p align="center"><a href="./Loops">&lt;- Previous</a></p>
