@@ -11,3 +11,5 @@
 **[Conditions](./Conditions)**
 
 **[If Expressions](./If-Expressions)**
+
+**[Functions](./Functions)**
