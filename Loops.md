@@ -15,3 +15,5 @@ while (i > 0) {
 }
 // will run 10 times
 ```
+
+<p align="center"><a href="./If-Expressions">&lt;- Previous</a> | <a href="./Functions">Next -></a></p>
