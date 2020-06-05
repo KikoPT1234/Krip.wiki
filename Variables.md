@@ -8,3 +8,5 @@ or, if you plan to change it later,
 ```js
 let burgersEaten = 5
 ```
+
+<p align="center"><a href="./Getting-Started">&lt;- Previous</a> | <a href="./Conditions">Next -></a></p>
