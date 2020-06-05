@@ -1,0 +1,1 @@
+To get started, you should have a (Spigot)[https://www.spigotmc.org/] or [Paper](https://papermc.io/) server ready. To install the plugin, you need to
