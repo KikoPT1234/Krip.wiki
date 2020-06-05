@@ -25,3 +25,5 @@ if (number > 5) print("greater")
 else if (number == 5) print("equal") // will print "equal" because 5 is equal to 5
 else print("less")
 ```
+
+<p align="center"><a href="./Conditions">&lt;- Previous</a> | <a href="./Loops">Next -></a></p>
