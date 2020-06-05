@@ -15,3 +15,5 @@
 **[Loops](./Loops)**
 
 **[Functions](./Functions)**
+
+**[Registering Events](./Registering-Events)**
