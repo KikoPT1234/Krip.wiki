@@ -18,3 +18,5 @@ onEvent("PlayerChatEvent", event => {
     event.player.send(format("&cYou're not allowed to chat!"))
 })
 ```
+
+<p align="center"><a href="./Functions">&lt;- Previous</a></p>
