@@ -23,4 +23,4 @@ number == 3 | number == 2 // true
 
 Conditions are mostly used when paired with [`if` statements](./If-Statements).
 
-<p align="center"><a href="./Variables">&lt;- Previous</a> | <a href="./If-Statements">Next -></a></p>
+<p align="center"><a href="./Variables">&lt;- Previous</a> | <a href="./If-Expressions">Next -></a></p>
