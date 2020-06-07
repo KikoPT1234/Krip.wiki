@@ -17,3 +17,5 @@
 **[Functions](./Functions)**
 
 **[Registering Events](./Registering-Events)**
+
+**[Registering Commands](./Registering-Commands)**
