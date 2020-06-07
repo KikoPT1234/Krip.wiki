@@ -13,3 +13,5 @@ registerCommand("broadcast", {
     broadcast(string(args[0]))
 })
 ```
+
+<p align="center"><a href="./Registering-Events">&lt;- Previous</a></p>
