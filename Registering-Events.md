@@ -19,4 +19,4 @@ onEvent("PlayerChatEvent", event => {
 })
 ```
 
-<p align="center"><a href="./Functions">&lt;- Previous</a><a href="./Registering-Commands">Next -></a></p>
+<p align="center"><a href="./Functions">&lt;- Previous</a> | <a href="./Registering-Commands">Next -></a></p>
