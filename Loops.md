@@ -1,17 +1,18 @@
 A loop is a piece of code that should run many times:
 
 ```js
-for (i = 1 to 10) {
+
+for (let i = 0; /* declaration */ i < 10; /* executes while condition is truthy */ i++ /* executes every loop */) {
     print(i)
 }
-// will print 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10
+// will print 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9
 ```
 
 While loops will only stop when the value is no longer truthy:
 ```js
 let i = 10
 while (i > 0) {
-    i = i - 1
+    i--
 }
 // will run 10 times
 ```
