@@ -27,6 +27,6 @@ Inside the function block, you can can put the code to run when the function is 
 f(5, 3) // 8
 ```
 
-There are also some built-in functions, such as `print`, `type`, `format`, `broadcast`, and `onEvent`.
+There are also some built-in functions, such as `print`, `type`, `format`, `broadcast`, `onEvent` and `registerCommand`.
 
 <p align="center"><a href="./Loops">&lt;- Previous</a> | <a href="./Registering-Events">Next -></a></p>
